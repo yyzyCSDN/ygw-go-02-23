@@ -4,4 +4,4 @@ import (
 	"strings"
 )
 
-func Normalize(text string) string { return strings.Join(strings.Split(text, " "), " ") }
+func Normalize(text string) string { return strings.Join(strings.Fields(text), " ") }
